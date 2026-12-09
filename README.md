@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" alt="Hunting a Monster icon" width="160"></p>
+
 # Hunting a Monster
 
 A crime game that teaches SQL in the browser. You work alongside Inspector Brock "The Rock" Malone and track down a predator named Peter by writing real SQL queries against an investigation database.
